@@ -3,19 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <title>My Java Game</title>
-    <!-- Loads CheerpJ directly from their servers -->
-    <script src="https://cjrtnc.leaningtech.com/5.0/loader.js"></script>
+    <script src="https://leaningtech.com"></script>
   </head>
   <body>
     <script type="module">
-      // Starts the Java environment (Defaults to Java 8; use {version: 17} or {version: 21} if needed)
-      await cheerpjInit(); 
+      // Uses Java 17 (if it still won't load, try changing 17 to 21 or 8)
+      await cheerpjInit({ version: 17 });
       
-      // Creates the screen size for Swing/AWT windows (adjust width/height to fit your game)
-      cheerpjCreateDisplay(800, 600); 
+      // Creates the game window (width, height)
+      cheerpjCreateDisplay(800, 600);
       
-      // Runs your JAR file ("/app/" always points to your website's main folder)
-      await cheerpjRunJar("/app/game.jar"); 
+      // REPLACE 'YOUR-REPO-NAME' with your exact GitHub repository name
+      await cheerpjRunJar("/app/Flappy/game.jar");
     </script>
   </body>
 </html>
