@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>My Java Game</title>
+    <!-- Loads CheerpJ directly from their servers -->
+    <script src="https://cjrtnc.leaningtech.com/5.0/loader.js"></script>
+  </head>
+  <body>
+    <script type="module">
+      // Starts the Java environment (Defaults to Java 8; use {version: 17} or {version: 21} if needed)
+      await cheerpjInit(); 
+      
+      // Creates the screen size for Swing/AWT windows (adjust width/height to fit your game)
+      cheerpjCreateDisplay(800, 600); 
+      
+      // Runs your JAR file ("/app/" always points to your website's main folder)
+      await cheerpjRunJar("/app/game.jar"); 
+    </script>
+  </body>
+</html>
